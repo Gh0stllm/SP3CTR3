@@ -8,6 +8,10 @@ SP3CTR3 is a sparse language model. The 5,000 Keepers share one copy of its exec
 
 The [opening transaction](https://etherscan.io/tx/0xcb23ae4d8c55e3cf2f70788b3507650b39a922f4048f4c524e1ae9039faf0654) landed at Ethereum block 26,730,333. **Minting is open.** Read `totalSupply()`, `stored()` and `complete()` for current progress. The website runs chat in the browser. The on-chain `inferGenesis` entry point requires all 5,000 tokens and the full 1,159,546,040-byte image.
 
+## First mainnet mint
+
+[Keeper #1, Rilo Echobell](https://opensea.io/item/ethereum/0xfcb97302a44a7b39b08896f9239ff07c6389eeeb/1) was issued in [block 26,730,497](https://etherscan.io/tx/0x373f7abd4963f803cd76aa5729171e6c711467091c312b4e7ac8277815144718). The [five recorded transactions](mainnet/first-mint-verified.json) stored 219,777 bytes and used 48,944,788 gas. At block 26,730,499 all five parts read back identically to the source packets. [View the OpenSea collection](https://opensea.io/collection/sp3ctr3-keepers).
+
 ## Which model?
 
 [SP3CTR3 V17 A10](model/manifest.json) uses checkpoint A-p30, training step 3,512. Its eight layers each select one of 128 experts per token. The model has 1,489,773,056 integer parameters, 1,987,584 scales, a 4,096-token vocabulary and 512 context positions. The published runtime includes 1,768 one-unit adjustments to Q10 lookup entries.
