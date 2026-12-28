@@ -1,0 +1,15 @@
+.venv/
+node_modules/
+fast/
+local/
+target/
+contracts/out/
+contracts/cache/
+contracts/proof/
+.DS_Store
+*.spz
+*.zip
+*.dylib
+*.so
+model/client/b3evm-par
+__pycache__/

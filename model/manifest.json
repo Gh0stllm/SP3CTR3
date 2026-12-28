@@ -1,0 +1,73 @@
+{
+  "name": "SP3CTR3 V17 A10",
+  "checkpoint": {
+    "label": "A-p30",
+    "step": 3512,
+    "seconds": 600.274653673172,
+    "source": "V16 + A-p30 shared update",
+    "floating_update_sha256": "cdbffd4e01d090091c7b3291c67bdcd31bcbd5f6052bda907b279ad527568b9f"
+  },
+  "role": "advisory_only",
+  "executable_model_actions": false,
+  "external_rpc": false,
+  "model_sha256": "da6b65ba92b300d90cca33e641ef811900123cb2ed0b69e713e8d8f51fc6adeb",
+  "hash_subject": "runtime.bin raw bytes",
+  "model_id_bytes32": "0xda6b65ba92b300d90cca33e641ef811900123cb2ed0b69e713e8d8f51fc6adeb",
+  "runtime": {
+    "file": "runtime.bin",
+    "bytes": 903374664,
+    "sha256": "da6b65ba92b300d90cca33e641ef811900123cb2ed0b69e713e8d8f51fc6adeb",
+    "audit_sha256": "2db2686828b8d59479d6995031b3a1987ec17f7354ed24c10bfcbc426306dbc6",
+    "tokenizer_sha256": "71d24fade9f27c783d3b4166f242ae0356469541f061ff8ec0fe97f365fe1db6",
+    "execution_contracts": 38597,
+    "driver_index": 38596,
+    "simulated_gas_cap": 120000000,
+    "local_engine": "revm 19.7.0 Prague",
+    "local_workers": 8
+  },
+  "portable_archive": {
+    "file": "A10.spz",
+    "bytes": 1064481567,
+    "sha256": "d6ccee4945e7071d11aff881841c91dd4994fa3b38760bb1d5d44a3a1723421e",
+    "recovery_pages_sha256": "85df1765fef383cfcefccd0053656e1766e41d48a603435bf2a73941f09645fd"
+  },
+  "model": {
+    "integer_parameters": 1489773056,
+    "scales": 1987584,
+    "layers": 8,
+    "hidden_width": 512,
+    "heads": 8,
+    "experts_per_layer": 128,
+    "expert_choices_per_layer": 1,
+    "context_positions": 512,
+    "vocab_size": 4096,
+    "budget_adjusted_q10_entries": 1768,
+    "max_abs_adjustment": 1,
+    "decoded_parameters_and_scales_sha256": "04d4222b5ddd7b8b34778ac74542bfd7c2fdeeca720912a8ad47fbcfd381ea72"
+  },
+  "deployment_estimates_prague": {
+    "inference_only": {
+      "bytes": 903404350,
+      "contracts": 38608,
+      "gas": 197452182562
+    },
+    "total": {
+      "bytes": 1159142082,
+      "contracts": 49014,
+      "gas": 253307799407
+    }
+  },
+  "tested_environment": {
+    "platform": "darwin",
+    "machine": "arm64",
+    "python": "3.9.6",
+    "numpy": "2.0.2",
+    "tokenizers": "0.22.1"
+  },
+  "included_native_sha256": {
+    "client/b3evm-par": "4172e69f8858c0a8a0981fa2818502890824e59e79ff6f3d47414f078fdb46d7",
+    "client/dot.dylib": "cd5e2266db3850a4792295276c98d358992ab2a3a004e418aee0652501e75d9a",
+    "entropy.so": "52b83a4fa3fcf37b6b4ebac97417796bd0e6a0948bc1b96582b1646ed9398711"
+  },
+  "weights_in_this_folder": false
+}

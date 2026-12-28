@@ -1,0 +1,18 @@
+{
+  "format": "A10-Keeper-9",
+  "parts": 25000,
+  "supply": 5000,
+  "partsPerNFT": 5,
+  "pages": 49020,
+  "basePages": 49014,
+  "bytecodeBytes": 1159251920,
+  "encodedBytes": 1159546040,
+  "runtime": "da6b65ba92b300d90cca33e641ef811900123cb2ed0b69e713e8d8f51fc6adeb",
+  "archivePages": "85df1765fef383cfcefccd0053656e1766e41d48a603435bf2a73941f09645fd",
+  "sha256": "5c6b4deece9227af42320389fa6d40c3bbe66e3a19b8ead3dcef160df21d9b13",
+  "driver": "0f29aaa934fcb98572cd040fa509477bd3de4ef19744cf8bc62cd41c2fd8781b",
+  "sources": "f7d3af7a2fc5c4e3bd812ca6e708811f35faed30da2308853c14bbf45842bfb3",
+  "driverIndex": 49014,
+  "tokenizerSHA256": "71d24fade9f27c783d3b4166f242ae0356469541f061ff8ec0fe97f365fe1db6",
+  "supportPages": 6
+}

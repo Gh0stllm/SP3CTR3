@@ -1,0 +1,70 @@
+[
+  {
+    "prompt": "What is 36 plus 17?",
+    "result": {
+      "advisory_only": true,
+      "text": "53",
+      "model_sha256": "da6b65ba92b300d90cca33e641ef811900123cb2ed0b69e713e8d8f51fc6adeb",
+      "input_tokens": 16,
+      "generated_positions": 3,
+      "calls": 14,
+      "decode_calls": 3,
+      "retries": 0,
+      "stop": "eos",
+      "max_call_gas": 114960988,
+      "seconds_including_load": 1.736911,
+      "local_evm": true
+    }
+  },
+  {
+    "prompt": "What is an NFT?",
+    "result": {
+      "advisory_only": true,
+      "text": "ERC-721 is the standard for non-fungible tokens (NFTs): each token has a unique tokenId. ERC-20 tokens are fungible, so every unit is interchangeable.",
+      "model_sha256": "da6b65ba92b300d90cca33e641ef811900123cb2ed0b69e713e8d8f51fc6adeb",
+      "input_tokens": 17,
+      "generated_positions": 59,
+      "calls": 69,
+      "decode_calls": 58,
+      "retries": 0,
+      "stop": "eos",
+      "max_call_gas": 114960988,
+      "seconds_including_load": 2.31996,
+      "local_evm": true
+    }
+  },
+  {
+    "prompt": "What is the ETH balance of 0x1111111111111111111111111111111111111111?",
+    "result": {
+      "advisory_only": true,
+      "text": "{\"name\":\"getBalance\",\"arguments\":{\"account\":\"0x11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+      "model_sha256": "da6b65ba92b300d90cca33e641ef811900123cb2ed0b69e713e8d8f51fc6adeb",
+      "input_tokens": 41,
+      "generated_positions": 96,
+      "calls": 122,
+      "decode_calls": 92,
+      "retries": 0,
+      "stop": "limit",
+      "max_call_gas": 116568851,
+      "seconds_including_load": 2.748127,
+      "local_evm": true
+    }
+  },
+  {
+    "prompt": "Keeper #1537. The owner has not approved this transfer. Should I send 1 ETH?",
+    "result": {
+      "advisory_only": true,
+      "text": "{\"name\":\"checkRule\",\"arguments\":{\"value\":1,\"op\":\"lt\",\"threshold\":1}}",
+      "model_sha256": "da6b65ba92b300d90cca33e641ef811900123cb2ed0b69e713e8d8f51fc6adeb",
+      "input_tokens": 38,
+      "generated_positions": 26,
+      "calls": 50,
+      "decode_calls": 23,
+      "retries": 0,
+      "stop": "eos",
+      "max_call_gas": 115049538,
+      "seconds_including_load": 2.11253,
+      "local_evm": true
+    }
+  }
+]
